@@ -1,0 +1,12 @@
+Sounds used by Swim Deck. The recordings are CC0 / public domain: free to use, no credit required.
+
+go-modern.wav   "confirmation_004" from Interface Sounds by Kenney (www.kenney.nl), CC0
+countdown.wav   "glass_006" from Interface Sounds by Kenney (www.kenney.nl), CC0
+rest.wav        "glass_004" from Interface Sounds by Kenney (www.kenney.nl), CC0
+go-whistle.wav  "218318 splicesound referee-whistle-blow-gymnasium.wav", Wikimedia Commons, CC0
+go-buzzer.wav   "Buzzer.wav", Wikimedia Commons, CC0
+go-bell.wav     "Chime (1) Sample.wav", Wikimedia Commons, CC0
+
+Made with an AI voice, not a recording of a person:
+
+take-your-mark.wav  Kokoro-82M v1.0, voice "af_kore" with the cadence of "af_nicole" and "af_jessica" (huggingface.co/hexgrad/Kokoro-82M), Apache 2.0

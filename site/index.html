@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Swim Deck: put practice on the pool TVs</title>
+  <meta name="description" content="Write your workout on your phone. Swim Deck puts it on the pool TVs and runs the clock and the horn for the whole practice." />
+  <meta name="theme-color" content="#0b3b5c" />
+  <meta property="og:title" content="Swim Deck" />
+  <meta property="og:description" content="Write your workout on your phone. Swim Deck puts it on the pool TVs and runs the clock for the whole practice." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/deck-live.webp" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="img/mark.svg" alt="" />Swim Deck</a>
+      <nav>
+        <a class="hide-sm" href="#why">Why</a>
+        <a class="hide-sm" href="#how">How it works</a>
+        <a class="hide-sm" href="#questions">Questions</a>
+        <a class="hide-sm" href="#setup">Setting it up</a>
+        <a class="btn pool" data-email href="#contact">Say hi</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Put practice on the pool TVs and let it run.</h1>
+        <p class="lede">Write your workout on your phone. Swim Deck puts it up on the TVs around the pool and runs the clock for the whole practice, horn included. You get to watch your swimmers instead of the pace clock.</p>
+        <div class="cta">
+          <a class="btn teal" data-email href="#contact">Get it for your team</a>
+          <a class="btn clear" href="#why">See how it works</a>
+        </div>
+        <p class="proof">Brownell Talbot Aquatics runs every practice on it.</p>
+      </div>
+      <div class="hero-tv" data-scroll>
+        <div class="tv">
+          <video class="clip" src="img/deck-clip.mp4" poster="img/deck-clip-poster.webp" muted loop playsinline autoplay preload="auto" aria-label="The deck screen during a set of 6 by 50 on the 1:00. It turns yellow for the last five seconds, then green when it's time to go."></video>
+        </div>
+        <p class="tv-note">What swimmers see: yellow means get ready, green means go.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why white" id="why">
+    <div class="wrap">
+      <div class="intro reveal">
+        <h2>So you can coach, not babysit the clock</h2>
+        <p>At most practices someone is watching the pace clock, yelling send-offs and reminding lanes what's next. Swim Deck takes that job off your hands. The TVs tell swimmers what they're doing and when to leave, so you can watch strokes, fix turns and spend time with the swimmer who needs it.</p>
+      </div>
+      <figure class="photo reveal" data-scroll>
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/bt-pool-phone.webp" width="1040" height="780" />
+          <img src="img/bt-pool.webp" alt="The pool at Brownell Talbot, with the Swim Deck pace clock on the TV above the lanes" width="1600" height="760" loading="lazy" />
+        </picture>
+        <figcaption>Swim Deck on the TV at Brownell Talbot's pool, showing the pace clock between sets.</figcaption>
+      </figure>
+      <ul class="more why-list stagger reveal">
+        <li>Swimmers stop asking what's next, because it's up on the TV.</li>
+        <li>Nobody misses a send-off because you were busy with another lane.</li>
+        <li>Assistant coaches can work with a group instead of reading out times.</li>
+        <li>Swimmers get used to reading the clock and leaving on their own.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="intro reveal">
+        <h2>Here's how a practice goes</h2>
+        <p>No whiteboard to copy down, and nobody has to stand by a laptop.</p>
+      </div>
+      <ol class="steps stagger reveal">
+        <li>
+          <h3>Write the workout</h3>
+          <p>On your phone, iPad or laptop. Sets, send-offs, drills and gear are a few taps each, and it adds up the yardage for you.</p>
+        </li>
+        <li>
+          <h3>Tap Run on TVs</h3>
+          <p>It shows up on every TV in the pool, from a computer that can sit in the office.</p>
+        </li>
+        <li>
+          <h3>Press Start</h3>
+          <p>The clock takes it from there. Pause, skip ahead or add a rep from your phone whenever you need to.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="white">
+    <div class="wrap">
+      <div class="pair">
+        <div class="screen reveal" data-scroll><video class="clip" src="img/deck-skip.mp4" poster="img/deck-skip.webp" muted loop playsinline preload="metadata" width="1280" height="720" aria-label="The deck TV moving through a kick set, 6 by 50 on the 1:00. The screen flashes green with each send-off as the rep count goes up."></video></div>
+        <div class="reveal">
+          <h2>Big enough to read from the other end</h2>
+          <p>Swimmers can see the set, which rep they're on, what to grab and what's coming up next. When it's almost time to leave, the whole screen tells them.</p>
+          <div class="colors">
+            <span><i style="background:var(--warn)"></i>Last 5 seconds</span>
+            <span><i style="background:var(--go)"></i>Go, with the horn</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pair flip">
+        <div class="screen reveal" data-scroll><video class="clip" src="img/deck-groups.mp4" poster="img/deck-groups.webp" muted loop playsinline preload="metadata" width="1280" height="720" aria-label="The deck TV with two groups on their own clocks. Group A leaves on the 1:00 and group B five seconds later, each with its own yellow and green."></video></div>
+        <div class="reveal">
+          <h2>Got two groups on different intervals?</h2>
+          <p>Split any set. Each group gets its own distance and send-off, and the TVs give each one its own clock and horn. If both groups leave together, they just share a clock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="pair">
+        <div class="phones reveal" data-scroll>
+          <div class="phone"><video class="clip" src="img/phone-remote.mp4" poster="img/phone-remote.webp" muted loop playsinline preload="metadata" width="786" height="1704" aria-label="A coach taps Start on the phone, opens the deck controls and skips ahead to the next set."></video></div>
+          <div class="phone"><video class="clip" src="img/phone-live.mp4" poster="img/phone-live.webp" muted loop playsinline preload="metadata" width="786" height="1704" aria-label="The open workout on the phone, with the set in the water highlighted and its clock counting."></video></div>
+        </div>
+        <div class="reveal">
+          <h2>Coach from anywhere on the deck</h2>
+          <p>Your phone shows what's in the water and how much time is left, with pause and skip right there. Want to change a set halfway through practice? Edit it on your phone, and the TVs catch up at the next send-off.</p>
+          <p>Every coach on staff can follow along on their own phone too.</p>
+        </div>
+      </div>
+
+      <div class="pair flip">
+        <div class="screen reveal" data-scroll><video class="clip" src="img/deck-pace.mp4" poster="img/deck-pace.webp" muted loop playsinline preload="metadata" width="1280" height="720" aria-label="The pace clock between practices, big seconds counting with four colored hands sweeping around the ring."></video></div>
+        <div class="reveal">
+          <h2>And a regular pace clock the rest of the time</h2>
+          <p>When there's no workout running, the TVs show a pace clock with four colored hands. The computer turns on straight into it, so there's nothing to set up before practice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white">
+    <div class="wrap">
+      <h2 class="reveal">A few more things worth knowing</h2>
+      <ul class="more stagger reveal">
+        <li>It keeps running if the Wi-Fi cuts out.</li>
+        <li>Demo videos from YouTube, Vimeo or Google Drive play on the TVs before a set.</li>
+        <li>If the computer restarts mid-practice, it comes back paused right where it left off.</li>
+        <li>It wears your team's colors and logo, with a photo of your pool behind the clock if you'd like.</li>
+        <li>You can print any workout for the binder.</li>
+        <li>Old workouts can come in from a PDF.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="intro reveal">
+        <h2>What you'll need</h2>
+        <p>Most pools already have all of it.</p>
+      </div>
+      <div class="need-box stagger reveal">
+        <div><h3>A computer for the TVs</h3><p>A Mac, Windows PC or Linux computer plugged into your pool TVs. An old one works great. Brownell Talbot's is a 2010 iMac.</p></div>
+        <div><h3>Something to play the horn</h3><p>Your PA system, or just the TVs' own speakers.</p></div>
+        <div><h3>Coaches' phones</h3><p>iPhone, iPad or a laptop, with nothing to download from an app store. Swimmers don't need anything.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="setup">
+    <div class="wrap">
+      <div class="intro reveal">
+        <h2>Setting it up</h2>
+        <p>Once you're signed up, we'll send you the app and your team's account. Here's how the pieces fit together. It takes about ten minutes.</p>
+      </div>
+      <div class="guide stagger reveal">
+        <div class="guide-card">
+          <span class="guide-tag">1</span>
+          <h3>The deck computer</h3>
+          <p class="guide-sub">The one plugged into your pool TVs.</p>
+          <ol>
+            <li>Install Swim Deck on it. It runs on a Mac, Windows or Linux computer.</li>
+            <li>Sign in with your team account, and tick <b>This computer runs the deck TVs</b> before you press Sign in.</li>
+            <li>That's what tells it this is the deck. From then on it opens straight to the pace clock, full screen, and waits for a coach to send it a workout.</li>
+          </ol>
+          <p class="guide-note">You can still write and edit workouts on this computer. Move the mouse and click the × in the corner to leave the deck screen. Most teams find it easiest to leave it as the deck screen and do the rest from their phones.</p>
+        </div>
+        <div class="guide-card">
+          <span class="guide-tag">2</span>
+          <h3>Phones, iPads and laptops</h3>
+          <p class="guide-sub">For every coach on deck.</p>
+          <ol>
+            <li>Open the link we send you and sign in to the same team account.</li>
+            <li>On an iPhone or iPad, tap Share, then Add to Home Screen, so it opens like an app.</li>
+            <li>That's it. When the deck computer is on, your phone finds it on its own, and Run on TVs puts a workout up.</li>
+          </ol>
+          <p class="guide-note">They don't have to share a Wi-Fi network. As long as the deck computer and your phone are both online, on any Wi-Fi or cell data, they'll connect.</p>
+        </div>
+        <div class="guide-card">
+          <span class="guide-tag">3</span>
+          <h3>Let the deck computer run itself</h3>
+          <p class="guide-sub">So nobody has to touch it before practice.</p>
+          <ol>
+            <li>In Swim Deck's Settings on that computer, turn on <b>Open when this computer starts</b> and <b>Start full screen</b>.</li>
+            <li>In the computer's own settings, have it sign in to its user account automatically, with no password screen. Mac, Windows and Linux all have an automatic login option.</li>
+            <li>Turn off sleep and the screen saver so the TVs stay on. If you'd like, set it to turn on by itself on a schedule or after a power cut.</li>
+          </ol>
+          <p class="guide-note">Then the computer turns on, signs in and opens right to the pace clock with nobody at the keyboard. It works best when that computer has just this one job.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <h2 class="reveal">Questions we get</h2>
+      <div class="faq stagger reveal">
+        <details>
+          <summary>How do we get set up?</summary>
+          <p>We make your team's account with your colors and logo, and send you the app for the computer by your TVs plus a link for coaches' phones. You add your own training groups as you write workouts. We'll help with each step.</p>
+        </details>
+        <details>
+          <summary>How much is it?</summary>
+          <p>It's priced per team for the year, with setup and help included. Send us a note and we'll put together a quote for your team.</p>
+        </details>
+        <details>
+          <summary>Do my phone and the deck computer need to be on the same Wi-Fi?</summary>
+          <p>No. They find each other through your team account, so each one just needs to be online. The deck computer can be on the school network while your phone is on the pool Wi-Fi or cell data.</p>
+        </details>
+        <details>
+          <summary>What if the Wi-Fi goes down?</summary>
+          <p>Practice keeps going. The computer running the TVs has everything it needs, and phones catch back up once the connection comes back.</p>
+        </details>
+        <details>
+          <summary>Can all our coaches use it?</summary>
+          <p>Yes. Your team shares one account, and every coach signs in on their own phone. Everybody sees the same workouts and can run the TVs.</p>
+        </details>
+        <details>
+          <summary>Can we bring our old workouts?</summary>
+          <p>If you can export them as a PDF, Swim Deck can read them in and check the yardage against the PDF's totals.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap reveal">
+      <h2>Want it at your pool?</h2>
+      <p>Send us a quick note about your team and your TVs. We'll get back to you with a price and a time to show you how it works.</p>
+      <div class="cta">
+        <a class="btn teal" data-email href="#contact">Email us</a>
+      </div>
+      <p class="addr" data-email-text></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>Swim Deck</span>
+      <span><a href="#setup">Setting it up</a> · <a href="#questions">Questions</a></span>
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+  <script src="anim.js"></script>
+</body>
+</html>
