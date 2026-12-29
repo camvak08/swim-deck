@@ -151,6 +151,28 @@ CMDLINE=/boot/firmware/cmdline.txt
 grep -q '^dtparam=rtc_bbat_vchg' "$CONFIG" || printf '\n[all]\ndtparam=rtc_bbat_vchg=3000000\n' >> "$CONFIG"
 grep -q 'video=HDMI-A-1' "$CMDLINE" || sed -i '1s/$/ video=HDMI-A-1:1920x1080@60D/' "$CMDLINE"
 
+echo "== Sound"
+# The horn goes to the USB sound adapter (into the PA) whenever one is plugged in, and stays there
+# when the HDMI cable or the TVs go off and on. Without an adapter it plays through HDMI.
+install -d /etc/wireplumber/wireplumber.conf.d /etc/wireplumber/main.lua.d
+cat > /etc/wireplumber/wireplumber.conf.d/51-swimdeck-sound.conf <<'CONF'
+monitor.alsa.rules = [
+  { matches = [ { node.name = "~alsa_output.usb-.*" } ]
+    actions = { update-props = { priority.session = 2000, priority.driver = 2000 } } }
+  { matches = [ { node.name = "~alsa_output.*hdmi.*" } ]
+    actions = { update-props = { priority.session = 100, priority.driver = 100 } } }
+]
+CONF
+# Older Raspberry Pi OS (WirePlumber 0.4) reads Lua instead.
+cat > /etc/wireplumber/main.lua.d/51-swimdeck-sound.lua <<'LUA'
+table.insert(alsa_monitor.rules, { matches = { { { "node.name", "matches", "alsa_output.usb-*" } } },
+  apply_properties = { ["priority.session"] = 2000, ["priority.driver"] = 2000 } })
+table.insert(alsa_monitor.rules, { matches = { { { "node.name", "matches", "alsa_output.*hdmi*" } } },
+  apply_properties = { ["priority.session"] = 100, ["priority.driver"] = 100 } })
+LUA
+# A speaker picked by hand earlier would win over the rule above, so forget it.
+rm -f "$HOME_DIR/.local/state/wireplumber/default-nodes"
+
 echo "== Download"
 systemctl daemon-reload
 if ! SWIMDECK_BUNDLE="$SITE/deckbox.tar.gz" "$ROOT/bin/update.sh" --no-restart; then echo "Download failed. Check the internet and run this again."; exit 1; fi
