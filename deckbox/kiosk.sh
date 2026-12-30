@@ -20,7 +20,7 @@ while true; do
     --noerrdialogs \
     --disable-infobars \
     --disable-session-crashed-bubble \
-    --disable-features=Translate \
+    --disable-features=Translate,WebRtcPipeWireCamera \
     --overscroll-history-navigation=0 \
     http://127.0.0.1/start
   sleep 3

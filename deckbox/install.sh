@@ -116,11 +116,13 @@ polkit.addRule(function (action, subject) {
 });
 RULE
 
-# The browser: sound with no tap, and the app may talk to the box server. The three names cover older and newer versions.
+# The browser: sound with no tap, never ask for a camera or mic, and the app may talk to the box server. The three names cover older and newer versions.
 install -d /etc/chromium/policies/managed
 cat > /etc/chromium/policies/managed/swimdeck.json <<JSON
 {
   "AutoplayAllowed": true,
+  "VideoCaptureAllowed": false,
+  "AudioCaptureAllowed": false,
   "LocalNetworkAccessAllowedForUrls": ["https://camvak08.github.io"],
   "LoopbackNetworkAllowedForUrls": ["https://camvak08.github.io"],
   "LocalNetworkAllowedForUrls": ["https://camvak08.github.io"],
