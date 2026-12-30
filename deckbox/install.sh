@@ -140,6 +140,15 @@ touch "$AUTO"
 grep -q swimdeck/bin/kiosk.sh "$AUTO" || echo "$ROOT/bin/kiosk.sh &" >> "$AUTO"
 chown "$USER_NAME:$USER_NAME" "$AUTO"
 
+echo "== Splash screen"
+# Only for looks, so a problem here never stops the install.
+THEME=/usr/share/plymouth/themes/pix
+if [ -d "$THEME" ]; then
+  { curl -fsSL "$SITE/deckbox/splash.png" -o "$ROOT/splash.png" &&
+    install -m 644 "$ROOT/splash.png" "$THEME/splash.png" &&
+    plymouth-set-default-theme --rebuild-initrd pix; } || echo "Couldn't set the splash screen. Everything else is fine."
+fi
+
 echo "== Look after itself"
 # Restart if the whole computer freezes, and keep logs in memory to spare the drive.
 install -d /etc/systemd/system.conf.d /etc/systemd/journald.conf.d
